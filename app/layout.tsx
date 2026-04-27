@@ -7,7 +7,10 @@ export const metadata: Metadata = {
     "Wholesale and retail contact links for Crown of Krishna, offering Laddu Gopal Poshak, Pagri and all deity accessories.",
   icons: {
     icon: "/crown-icon.png"
-  }
+  },
+  verification: {
+    google: "SZnyqprKj2SXdCLfX5avfnx8FOkW50VYG4DeTLKfl7A",
+  },
 };
 
 export default function RootLayout({
